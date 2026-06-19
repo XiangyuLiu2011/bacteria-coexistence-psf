@@ -1,0 +1,26 @@
+{
+    "id": "0EC61F0E",
+    "path": "D:/Postdoc/Effects of root-associated bacteria on plant coexistence and later occurring PSF/MCT_Bacteria_effects_on_coexistence/code/03_interacting_plant_on_subsequent_plant_biomass.R",
+    "project_path": "code/03_interacting_plant_on_subsequent_plant_biomass.R",
+    "type": "r_source",
+    "hash": "0",
+    "contents": "",
+    "dirty": false,
+    "created": 1781857282727.0,
+    "source_on_save": false,
+    "relative_order": 3,
+    "properties": {
+        "source_window_id": "",
+        "Source": "Source",
+        "cursorPosition": "281,0",
+        "scrollLine": "266"
+    },
+    "folds": "",
+    "lastKnownWriteTime": 1781883181,
+    "encoding": "UTF-8",
+    "collab_server": "",
+    "source_window": "",
+    "last_content_update": 1781883181433,
+    "read_only": false,
+    "read_only_alternatives": []
+}
